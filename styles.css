@@ -1,0 +1,182 @@
+:root{color-scheme:light;--paper:#faf9f6;--ink:#26362f;--muted:#59645d;--green:#214f3c;--line:#d8ddd6}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65}.container{width:min(1040px,calc(100% - 96px));margin-inline:auto}a{color:inherit}.site-header{border-bottom:1px solid var(--line)}.header-inner{min-height:106px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,'Times New Roman',serif;font-size:26px;letter-spacing:-.6px;text-decoration:none}.brand-dot{color:var(--green)}.review-note{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:var(--muted)}.intro{padding:83px 0 47px}.eyebrow{margin:0 0 18px;font-size:11px;letter-spacing:1.9px;font-weight:700;text-transform:uppercase;color:var(--green)}h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.2}h1{font-size:clamp(36px,5vw,56px);letter-spacing:-1.6px;margin:0 0 19px}.subtitle{font-size:18px;color:var(--muted);margin:0}.paths{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}.path-card{background:#fff;border:1px solid var(--line);padding:37px 35px 34px}.path-card .eyebrow{margin-bottom:24px}h2{font-size:29px;letter-spacing:-.5px;margin:0 0 13px}.card-description{margin:0 0 10px;color:var(--ink);font-size:16px}.card-detail{color:var(--muted);font-size:14px;max-width:340px;margin:0 0 30px}button{font:inherit;cursor:pointer}.path-button{display:flex;justify-content:space-between;align-items:center;gap:30px;width:100%;border:0;border-top:1px solid var(--line);background:transparent;color:var(--green);padding:20px 0 0;text-align:left;font-size:14px;font-weight:700}.path-button span{font-size:21px;font-weight:400}.path-button:hover{color:#0a3421;text-decoration:underline;text-underline-offset:5px}:focus-visible{outline:3px solid #466d55;outline-offset:5px}.sample{border-top:1px solid var(--line);margin-top:24px;padding-top:24px;font-size:14px}.sample-label{font-size:11px;letter-spacing:.5px;color:var(--green);font-weight:700;margin-top:0}h3{font-size:23px;margin:12px 0}.sample ol{padding-left:22px}.sample-tip{color:var(--muted)}.sample-disclaimer{font-size:12px;color:var(--muted);margin:20px 0 0}fieldset{border:0;padding:0;margin:20px 0 14px}legend{font-weight:700;margin-bottom:12px}label{display:flex;align-items:center;gap:10px;padding:8px 0}input{accent-color:var(--green);width:17px;height:17px}.check-button{border:1px solid var(--green);background:var(--green);color:white;padding:8px 16px;font-size:14px}.check-button:hover{background:#153b2b}.answer-feedback:empty{display:none}.answer-feedback{border-left:2px solid var(--green);padding-left:12px}.proposed{display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin-top:51px;color:var(--muted);font-family:Georgia,'Times New Roman',serif;font-size:18px}.proposed-note{font-family:Arial,Helvetica,sans-serif;font-size:12px}footer{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;padding-block:28px 34px}footer p{margin:0}.skip-link{position:absolute;top:8px;left:8px;padding:8px 16px;background:white;transform:translateY(-180%);z-index:1}.skip-link:focus{transform:none}[hidden]{display:none!important}@media(max-width:700px){.container{width:calc(100% - 40px)}.header-inner{min-height:86px;gap:12px}.brand{font-size:23px}.review-note{font-size:9px;letter-spacing:.7px}.intro{padding:54px 0 34px}.subtitle{font-size:16px}.paths{grid-template-columns:1fr;gap:20px}.path-card{padding:29px 25px}.card-detail{max-width:none}.proposed{margin-top:35px;align-items:flex-start;flex-direction:column;gap:3px}footer{flex-wrap:wrap;gap:8px}h2{font-size:28px}}@media(prefers-reduced-motion:no-preference){button{transition:color .15s,background-color .15s}}
+
+.toggle-icon::before{content:"+"}.path-button[aria-expanded="true"] .toggle-icon::before{content:"−"}
+
+#practice fieldset+fieldset{border-top:1px solid var(--line);padding-top:20px}.return-button{display:block;margin-top:16px;padding:8px 0;border:0;background:transparent;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.mini-catalog button,#video-course button,summary{cursor:pointer}.mini-catalog button,#video-course button{font:inherit;border:1px solid var(--line);background:#fff;color:var(--green);padding:9px 14px;margin:3px 6px 3px 0;text-align:left}.mini-catalog button:hover,#video-course button:hover{background:#eef3ed}details{margin-top:24px}summary{color:var(--green);font-size:14px}#video-course{margin-top:32px;padding:30px;border:1px solid var(--line);background:white}#video-course h3{font-size:30px}#video-course h4{font-family:Georgia,serif;font-size:23px;margin:12px 0}#video-course p{max-width:75ch}.series-list{padding-left:24px}.series-list li{margin-bottom:24px}.series-list p{margin:6px 0}.series-list small{color:var(--muted)}.video-frame{position:relative;aspect-ratio:4/3;max-height:85vh;overflow:hidden;background:#16271e;max-width:850px;margin:24px 0;color:white}.video-frame #media-mount,.video-frame video,.video-frame iframe{width:100%;height:100%;border:0;display:block}.video-frame video{object-fit:contain}.video-overlay{position:absolute;inset:0;color:var(--ink)}.video-overlay .sample-label{margin:0}.video-overlay label{display:flex;flex-wrap:wrap;gap:10px}.video-overlay select,.video-overlay textarea{font:inherit;padding:7px;max-width:100%;border:1px solid var(--line);background:white;color:var(--ink)}.video-overlay textarea{width:100%}.video-overlay fieldset{margin:8px 0}.video-overlay #activity-feedback{border-left:2px solid var(--green);padding-left:12px}.video-overlay #activity-feedback:empty{display:none}.memory-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}#video-course .memory-grid button{min-height:55px;text-align:center}#video-course button:disabled{opacity:.65;cursor:default}.player-actions{display:flex;flex-wrap:wrap}#lesson-next{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}@media(max-width:700px){#video-course{padding:18px 14px}.video-frame{aspect-ratio:9/16}#video-course h3{font-size:26px}}
+
+/* Three distinct entry points; existing lesson layouts remain below the cards. */
+.paths{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.path-card{padding:30px 25px;min-height:330px;display:flex;flex-direction:column}.path-card .path-button{margin-top:auto}.path-card h2{font-size:30px}.path-card .card-detail{max-width:none}.path-card .sample{flex-shrink:0}@media(max-width:900px){.paths{grid-template-columns:1fr}.path-card{min-height:0}.path-card .path-button{margin-top:0}}
+
+.consultancy-entry{text-decoration:none}.consultancy-entry:hover{text-decoration:underline;text-underline-offset:5px}
+
+/* Activity card: sits on the paused video like H5P Interactive Video. The lesson sentence is in the upper part of each video, so the card stays low. */
+.activity-card{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);width:min(680px,calc(100% - 24px));max-height:58%;overflow:auto;overscroll-behavior:contain;background:#fff;border:1px solid var(--line);border-top:3px solid var(--green);box-shadow:0 6px 24px rgba(0,0,0,.35);padding:12px 18px 14px;font-size:15px;line-height:1.45}
+.activity-card[data-kind="results"]{max-height:66%}
+#video-course #finish-video{background:var(--green);color:#fff;border-color:var(--green);min-height:44px}
+.activity-card.collapsed{width:auto;padding:4px 8px}
+.activity-card:focus{outline:3px solid #466d55;outline-offset:-3px}
+#video-course .card-toggle{float:right;margin:0 0 4px 10px;padding:6px 10px;min-height:36px;font-size:13px}
+#video-course .activity-card h4{font-size:20px;margin:4px 0 6px}
+.activity-card p{margin:6px 0}
+.activity-card fieldset{display:flex;flex-wrap:wrap;gap:8px}
+.activity-card legend{font-size:13px;margin-bottom:6px}
+.video-overlay fieldset label{flex:1 1 130px;flex-wrap:nowrap;min-height:44px;padding:6px 12px;border:1px solid var(--line);cursor:pointer}
+.video-overlay fieldset label:hover,.video-overlay fieldset label:has(:checked){background:#eef3ed;border-color:var(--green)}
+.video-overlay fieldset label:focus-within{outline:3px solid #466d55;outline-offset:1px}
+.video-overlay fieldset input:focus-visible{outline:0}
+.title-note{font:12px Arial,Helvetica,sans-serif;color:var(--muted)}
+.video-overlay label:has(select){flex-wrap:nowrap;justify-content:space-between;padding:4px 0}
+.video-overlay select{min-height:44px;min-width:0;max-width:58%}
+.activity-card #activity-actions button,.activity-card .memory-grid button{min-height:44px}
+.activity-card .memory-grid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:700px){.activity-card{left:8px;right:8px;bottom:8px;transform:none;width:auto;max-height:60%;padding:10px 12px}.activity-card.collapsed{left:auto}.activity-card .memory-grid{grid-template-columns:1fr 1fr}#video-course .activity-card h4{font-size:17px;margin:0 0 4px}.activity-card{line-height:1.35}.activity-card p{margin:4px 0}.activity-card legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.activity-card fieldset{gap:6px;margin:6px 0}#video-course .card-toggle{margin-bottom:2px}}
+/* Short screens, such as a phone on its side: the card moves beside the picture. */
+@media(max-height:500px) and (min-width:560px){.video-frame{aspect-ratio:auto;height:85vh}.activity-card,.activity-card[data-kind="results"]{left:auto;right:8px;bottom:8px;transform:none;width:max(260px,calc(50% - 90px));max-height:calc(100% - 16px)}.activity-card.collapsed{width:auto}.activity-card .memory-grid{grid-template-columns:1fr 1fr}.activity-card{padding:8px 12px;line-height:1.3}#video-course .activity-card h4{font-size:17px;margin:0 0 4px}.activity-card p{margin:4px 0}}
+
+/* Sample layout (Lesson 01): the video keeps one half and the question takes the other, so nothing covers the video. */
+.video-frame.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);max-width:none;aspect-ratio:auto;height:min(620px,88vh);max-height:none;border:1px solid var(--line)}
+.split #media-mount{min-height:0}
+.split .video-overlay{position:static;min-width:0;min-height:0}
+.video-frame.split .activity-card{position:static;transform:none;width:100%;height:100%;max-height:none;border:0;box-shadow:none;padding:20px 22px 0}
+#video-course .split .activity-card h4{font-size:22px}
+.split .activity-card fieldset{flex-direction:column}
+.split .video-overlay fieldset label{flex:none}
+.split #activity-actions,.split #quiz-actions{position:sticky;bottom:0;background:#fff;padding:8px 0 12px}
+.blank-line{display:block}
+.blank-line input{width:9ch;height:44px;margin:0 4px;padding:4px 8px;font:inherit;border:1px solid var(--muted);background:#fff;color:var(--ink)}
+#video-course .report-actions button,#video-course .report button{min-height:44px}
+#video-course button.primary{background:var(--green);color:#fff;border-color:var(--green)}
+#video-course button.primary:hover{background:#153b2b}
+#video-course .split #finish-video:not(.primary){background:#fff;color:var(--green);border-color:var(--line)}
+.report{padding-left:24px}.report li{margin:0 0 12px;padding:0 0 12px;border-bottom:1px solid var(--line)}
+.report .right strong{color:var(--green)}.report .missed strong{color:#8a2f1d}
+/* Only an upright phone is too narrow for side-by-side halves. */
+@media(max-width:520px) and (orientation:portrait){.video-frame.split{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);height:92vh;height:92svh}.video-frame.split .activity-card{padding:10px 12px 0}#video-course .split .activity-card h4{font-size:18px}}
+
+/* Must match BUILD in video-player.js. */
+:root{--build:12}
+
+/* Course page sample (Lesson 01): the whole lesson fits one window and long content scrolls inside its own panel.
+   video-player.js picks data-mode from the window size: wide, medium (upright tablet), narrow (upright phone) or
+   short (phone on its side, low window). Below the minimum heights the page scrolls instead of being squeezed. */
+body.course-open .site-header,body.course-open .intro,body.course-open .paths,body.course-open .proposed,body.course-open footer{display:none}
+body.course-open .container{width:100%}
+#video-course.course-page{display:flex;flex-direction:column;gap:8px;height:100vh;height:100svh;min-height:500px;margin:0;padding:8px 14px 10px;border:0}
+#video-course.course-page:focus{outline:0}
+.course-top{display:flex;align-items:center;gap:14px;flex:none}
+#video-course .course-top button{margin:0;min-height:44px;font-size:15px;white-space:nowrap}
+.course-title{min-width:0}#video-course .course-title h3{margin:0;font-size:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.course-version{margin:0;font-size:12px;line-height:1.3;color:var(--muted)}
+.course-brand{margin-left:auto;font-family:Georgia,'Times New Roman',serif;font-size:18px;white-space:nowrap}
+.course-layout{flex:1;min-height:0;display:grid;column-gap:14px;grid-template:"contents main tabs" auto "contents main panels" minmax(0,1fr)/var(--toc,262px) minmax(0,1fr) var(--side,312px)}
+/* panels the student has hidden: the video takes their space */
+.no-contents[data-mode=wide] .course-contents,.no-side .course-tabs,.no-side .course-panels,.no-side:not([data-mode=wide]) .course-contents{display:none}
+.no-contents[data-mode=wide] .course-layout{grid-template:"main tabs" auto "main panels" minmax(0,1fr)/minmax(0,1fr) var(--side,312px)}
+.no-side[data-mode=wide] .course-layout{grid-template:"contents main" minmax(0,1fr)/var(--toc,262px) minmax(0,1fr)}
+#video-course.no-side:is(.no-contents,[data-mode=medium],[data-mode=short]) .course-layout{grid-template:"main" minmax(0,1fr)/minmax(0,1fr)}
+#hide-side{margin-left:auto!important}#hide-side+.course-brand{margin-left:0}[data-mode=medium] .course-brand{display:none}
+.course-contents{grid-area:contents}.course-main{grid-area:main}.course-tabs{grid-area:tabs}.course-panels{grid-area:panels}
+.course-contents,.course-panels{min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line)}
+/* contents */
+.course-contents{background:var(--paper)}
+#video-course .course-contents h4{margin:0;padding:10px 14px;font-size:18px;border-bottom:1px solid var(--line)}
+#video-course #contents-toggle{display:flex;align-items:center;gap:8px;width:100%;margin:0;padding:10px 14px;border:0;background:transparent;font-weight:700;font-size:15px;min-height:44px}
+#contents-toggle::before{content:"›";font-size:20px;line-height:1;transition:transform .15s}#contents-toggle[aria-expanded="true"]::before{transform:rotate(90deg)}
+#contents-toggle span,#contents-toggle small{white-space:nowrap}#contents-toggle small{margin-left:auto;font-weight:400;color:var(--muted)}
+#contents-list ol{margin:0;padding:0;list-style:none;counter-reset:lesson}
+#video-course #contents-list li button{display:flex;gap:10px;width:100%;margin:0;padding:7px 10px;border:0;border-top:1px solid var(--line);border-left:4px solid transparent;background:transparent;color:var(--ink);font-size:14px;line-height:1.4;min-height:40px}
+#contents-list li button::before{counter-increment:lesson;content:counter(lesson);color:var(--muted);min-width:1em}
+#video-course #contents-list li button:hover{background:#eef3ed}
+#video-course #contents-list li button[aria-current]{background:#e4ede4;border-left-color:var(--green);font-weight:700}
+#contents-list>p{margin:0;padding:10px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+#video-course #series-about{margin:0 14px 12px;min-height:44px;font-size:14px}
+/* video, control bar and links */
+.course-main{display:flex;flex-direction:column;min-width:0;min-height:0}
+.player{flex:1;min-height:0;display:flex;flex-direction:column}
+.course-page .video-frame,.course-page .video-frame.split{flex:1;min-height:0;height:auto;max-height:none;max-width:none;aspect-ratio:auto;margin:0}
+.course-foot{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;font-size:14px;min-height:30px}
+.course-foot p{margin:0}.course-links{margin-left:auto!important}.course-foot .player-actions:not(:has(button:not([hidden]))){display:none}
+.control-bar{--played:0;--watched:0;--question:.8;position:relative;flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;border:1px solid var(--line);border-top:0;background:var(--paper);padding:4px 12px 6px;font-size:14px}
+.timeline{position:relative;flex:0 0 100%;height:28px}
+.timeline-track{position:absolute;left:8px;right:8px;top:50%;margin-top:-3px;height:6px;border-radius:3px;background:#c9cfc8}
+.timeline-track i{position:absolute;top:0;bottom:0;left:0;border-radius:3px}
+.timeline-track .watched{width:calc(var(--watched)*100%);background:#8fb39d}.timeline-track .played{width:calc(var(--played)*100%);background:var(--green)}
+.question-mark,.question-key{display:inline-block;width:12px;height:12px;background:#b4540a;border:2px solid #fff;box-shadow:0 0 0 1px #b4540a;transform:rotate(45deg)}
+.question-mark{position:absolute;top:-3px;left:calc(var(--question)*100% - 6px)}.question-key{margin:0 9px -1px 3px}
+.control-bar input[type=range]{accent-color:var(--green);margin:0;cursor:pointer}
+#bar-seek{position:absolute;top:0;left:0;width:100%;height:100%;-webkit-appearance:none;appearance:none;background:transparent}
+#bar-seek::-webkit-slider-runnable-track{background:transparent}
+#bar-seek::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:16px;height:16px;border-radius:50%;background:var(--green);border:2px solid #fff;box-shadow:0 0 0 1px var(--green)}
+#bar-seek::-moz-range-track{background:transparent}#bar-seek::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--green);border:2px solid #fff}
+#bar-seek:disabled{cursor:default}#bar-seek:disabled::-webkit-slider-thumb{background:var(--muted);box-shadow:0 0 0 1px var(--muted)}
+#video-course .control-bar button{margin:0;min-height:40px;min-width:72px;padding:6px 10px;text-align:center}
+#video-course #bar-play:not(:disabled){background:var(--green);color:#fff;border-color:var(--green)}
+#bar-time{font-variant-numeric:tabular-nums;white-space:nowrap}#video-course #bar-note{margin:0;font-size:13px;color:var(--muted)}
+.bar-row{display:contents}.bar-volume{order:1;display:flex;align-items:center;gap:8px;margin-left:auto}#bar-volume{width:90px;height:40px}
+.bar-speed{order:2;padding:0;gap:8px}.bar-speed select{font:inherit;min-height:40px;padding:4px 8px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+/* tabs and panels */
+.course-tabs{display:flex}
+#video-course .course-tabs button{flex:1 1 auto;margin:0;padding:8px 6px;border:0;border-bottom:3px solid transparent;background:transparent;min-height:44px;color:var(--muted);font-size:15px;text-align:center}
+#video-course .course-tabs [aria-selected=true]{border-bottom-color:var(--green);color:var(--green);font-weight:700}
+.course-panels{font-size:15px;line-height:1.5}
+#panel-overview{padding:4px 14px 12px}#video-course .course-panels h4{font-size:18px}.course-panels ul{margin:0;padding-left:20px}#panel-overview p{margin:8px 0}
+#panel-transcript,.transcript{height:100%}.transcript{position:relative;overflow:auto;overscroll-behavior:contain}
+.transcript .transcript-note{margin:0;padding:8px 12px;font-size:13px;color:var(--muted)}
+.transcript [data-line]{display:flex;gap:8px;align-items:center;margin:0;padding:2px 10px 2px 4px}.transcript .now{background:#e4ede4}
+#video-course .transcript button{margin:0;padding:6px 8px;min-width:52px;min-height:36px;border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+/* extra quizzes: in the same half as the questions */
+.quiz-list{display:grid;gap:6px;margin:8px 0}#video-course .quiz-list button{display:flex;justify-content:space-between;gap:10px;margin:0;min-height:44px;align-items:center}.quiz-list span{color:var(--muted)}
+#video-course #quiz-actions button{min-height:44px}
+#quiz-feedback{border-left:2px solid var(--green);padding-left:12px}#quiz-feedback:empty{display:none}
+@media(min-width:1500px){[data-mode=wide]{--toc:270px;--side:400px}}
+/* upright tablet: the video across the top; tabs and their panel below it */
+[data-mode=medium] .course-layout{grid-template:"main" minmax(0,1fr) "tabs" auto "panels" 30%/minmax(0,1fr)}
+[data-mode=medium] .course-contents,[data-mode=narrow] .course-contents,[data-mode=short] .course-contents{grid-area:panels}
+/* phone on its side, or a low window: one column of tabs beside the video */
+#video-course[data-mode=short]{min-height:330px;padding:4px 10px 6px;gap:4px}
+[data-mode=short] .course-layout{grid-template:"main tabs" auto "main panels" minmax(0,1fr)/minmax(0,1fr) minmax(280px,38%)}
+[data-mode=short] .back-to,[data-mode=narrow] .back-to,[data-mode=narrow] .course-brand{display:none}
+/* the links move to the top row, to leave the height to the video */
+[data-mode=short] .course-brand{display:none}#video-course[data-mode=short]{position:relative}[data-mode=short] .course-links{position:absolute;top:4px;right:10px;line-height:24px}[data-mode=short] .course-links a{padding-block:10px}
+#video-course[data-mode=short] .course-tabs button{padding-inline:2px}[data-mode=short] .course-title{max-width:45%}[data-mode=short] .course-top{padding-right:240px}[data-mode=short] .course-foot{min-height:22px}#video-course[data-mode=short] .course-title h3{font-size:18px}
+/* upright phone: a large video; a tab opens its panel below and a second tap closes it */
+#video-course[data-mode=narrow]{min-height:460px;padding:4px 8px 6px;gap:4px}
+[data-mode=narrow] .course-layout{grid-template:"main" minmax(0,11fr) "tabs" auto "panels" minmax(0,9fr)/minmax(0,1fr)}
+[data-mode=narrow].pane-closed .course-layout{grid-template-rows:minmax(0,1fr) auto 0}[data-mode=narrow].pane-closed .course-panels{display:none}
+/* with a panel open, the time, note and links give their space to the video */
+[data-mode=narrow]:not(.pane-closed) #bar-time,[data-mode=narrow]:not(.pane-closed) #bar-note,[data-mode=narrow]:not(.pane-closed) .course-links{display:none}
+[data-mode=narrow] .course-tabs{border-top:1px solid var(--line)}
+#video-course[data-mode=narrow] .course-title h3{font-size:18px}[data-mode=narrow] .course-version,[data-mode=short] .course-version{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.asking[data-mode=narrow] #hide-side,.asking[data-mode=short] #hide-side{display:none}
+@media(max-width:1700px){[data-mode=wide] .bar-rule{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}[data-mode=medium] .bar-rule,[data-mode=narrow] .bar-rule,[data-mode=short] .bar-rule,[data-mode=narrow] .speed-word,[data-mode=short] .speed-word{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-mode=narrow] .control-bar{position:relative;padding:2px 6px 4px;gap:2px 8px}
+[data-mode=narrow] .bar-volume{flex:1 0 122px;margin:0}[data-mode=narrow] #bar-volume{flex:1;width:50px;min-width:44px}
+[data-mode=narrow] #bar-time,[data-mode=narrow] #bar-note{order:3}[data-mode=narrow] #bar-note{margin-left:auto!important}
+#video-course[data-mode=narrow] .control-bar button{min-width:60px;padding-inline:6px}
+[data-mode=short] .control-bar{position:relative;padding:0 8px 2px;gap:0 8px}#video-course[data-mode=short] .control-bar button{min-width:64px;padding-inline:6px}[data-mode=short] #bar-volume{width:64px}
+[data-mode=short] #bar-note{display:none}
+/* While questions are open on a phone they get the space of the tabs and the timeline. */
+.asking[data-mode=narrow] .course-layout,.asking[data-mode=short] .course-layout{display:flex}.asking[data-mode=narrow] .course-main,.asking[data-mode=short] .course-main{flex:1}
+.asking[data-mode=narrow] .course-layout>:not(.course-main),.asking[data-mode=short] .course-layout>:not(.course-main),.asking[data-mode=narrow] .timeline,.asking[data-mode=short] .timeline,.asking[data-mode=narrow] #bar-time,.asking[data-mode=narrow] #bar-note,.asking[data-mode=narrow] .course-links,.asking[data-mode=short] .course-links{display:none}
+.asking[data-mode=narrow] #player-status,.asking[data-mode=short] #player-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.asking[data-mode=narrow] .course-foot,.asking[data-mode=short] .course-foot{position:relative;min-height:0}
+[data-mode=narrow] .video-frame.split{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,2fr) minmax(0,3fr)}
+[data-mode=short] .video-frame.split,[data-mode=medium] .video-frame.split,[data-mode=wide] .video-frame.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.course-page .video-frame.split .activity-card{padding:12px 16px 0}#video-course.course-page .split .activity-card h4{font-size:20px;margin:2px 0 4px}
+[data-mode=narrow] .video-frame.split .activity-card,[data-mode=short] .video-frame.split .activity-card{padding:8px 12px 0}#video-course[data-mode=narrow] .split .activity-card h4,#video-course[data-mode=short] .split .activity-card h4{font-size:18px;margin:0}
+[data-mode=narrow] .split .activity-card legend,[data-mode=short] .split .activity-card legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-mode=short] .split .activity-card p,[data-mode=narrow] .split .activity-card p{margin:3px 0}
+[data-mode=short] .split .activity-card fieldset,[data-mode=wide] .split .activity-card fieldset{margin:4px 0}[data-mode=short] .split .activity-card fieldset{flex-direction:row}[data-mode=short] .split .video-overlay fieldset label{flex:1 1 auto}
+.course-page .split #activity-actions,.course-page .split #quiz-actions{padding:4px 0 8px}
+/* Touch screens: finger-sized controls and larger small print. Fields use 16px because iPhones zoom the page when a
+   smaller field is tapped. */
+@media(pointer:coarse),(max-width:960px){
+.course-page .timeline{height:44px}.course-page #bar-seek::-webkit-slider-thumb{width:22px;height:22px}.course-page #bar-seek::-moz-range-thumb{width:18px;height:18px}
+#video-course.course-page .control-bar button,.course-page .bar-speed select,#video-course.course-page .quiz-list button,#video-course.course-page .transcript button{min-height:44px}.course-page #bar-volume{height:44px}
+.course-page select,.course-page input[type=text],.course-page textarea{font-size:16px!important}
+.course-page .course-links a{display:inline-block;padding:10px 4px;min-height:44px}
+#video-course.course-page .transcript button,#video-course.course-page #contents-list li button,#video-course.course-page .quiz-list button{font-size:15px;min-height:44px}
+.course-version,#contents-list>p,.course-page .sample-label,.course-page .title-note,.course-page .transcript-note,#video-course.course-page #bar-note,#contents-toggle small,.course-page legend{font-size:14px!important}
+.course-page .activity-card,.course-panels{font-size:16px}
+}

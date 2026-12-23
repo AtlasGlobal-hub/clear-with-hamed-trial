@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A private review prototype for Teaching, Learning and Consultancy.">
+  <title>Clear with Hamed — Teaching, Learning &amp; Consultancy</title>
+  <link rel="stylesheet" href="styles.css?v=12">
+  <script src="script.js?v=12" defer></script>
+  <script src="video-lessons.js?v=12" defer></script>
+  <script src="video-player.js?v=12" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="./">Clear with Hamed<span class="brand-dot" aria-hidden="true">.</span></a><span class="review-note">Review prototype</span></div></header>
+  <main id="main" class="container">
+    <section class="learning" aria-labelledby="learning-title">
+      <div class="intro"><p class="eyebrow">A little clarity, every day</p><h1 id="learning-title">Teaching, Learning &amp; Consultancy</h1><p class="subtitle">Three paths. One clear starting point.</p></div>
+      <div class="paths">
+        <article class="path-card" aria-labelledby="teachers-title">
+          <p class="eyebrow">For teachers</p><h2 id="teachers-title">Teaching</h2><p class="card-description">Sharing from my experience</p><p class="card-detail">Tips drawn from experience. A space for Hamed’s teaching reflections, with placeholder content for now.</p>
+          <button class="path-button" type="button" aria-expanded="false" aria-controls="teacher-sample">Explore teaching tips <span class="toggle-icon" aria-hidden="true"></span></button>
+          <div class="sample" id="teacher-sample" hidden>
+            <p class="sample-label">Placeholder · Teaching reflection</p><h3>A tip to share</h3><p>Hamed’s own teaching experiences and tips will go here.</p><p class="sample-tip">Suggested structure: a classroom situation, an approach tried, and a reflection on what was learned.</p><p class="sample-disclaimer">Placeholder for review only. No personal experience or teaching outcome is being claimed.</p>
+          </div>
+        </article>
+        <article class="path-card" aria-labelledby="learners-title">
+          <p class="eyebrow">For learners</p><h2 id="learners-title">Learning</h2><p class="card-description">English mini-lessons · Learn and practise</p><p class="card-detail">One everyday English idea, with a short practice to try for yourself.</p>
+          <button class="path-button" type="button" aria-expanded="false" aria-controls="learner-sample">Explore lessons <span class="toggle-icon" aria-hidden="true"></span></button>
+          <div class="sample" id="learner-sample" hidden>
+            <div class="mini-catalog"><h3>Choose your English path</h3><button type="button" data-course="general">General English</button> <button type="button" data-course="academic">Academic English</button><p>Open a series below, or revisit the earlier text practice.</p></div>
+            <details><summary>Earlier sample text practice</summary>
+            <p class="sample-label">Sample interactive lesson · Everyday English</p>
+            <h3>A routine or right now?</h3>
+            <p>Goal: choose between a regular habit and an action happening now.</p>
+            <p>Use the <strong>present simple</strong> for routines: “I read every day.” With he, she or it, add -s: “She reads every day.”</p>
+            <p>Use <strong>am / is / are + verb-ing</strong> for an action happening now: “I am reading now.” “She is reading now.” “They are reading now.”</p>
+            <p>Choose an answer for each question to see feedback straight away.</p>
+            <form id="practice">
+              <fieldset data-correct="is-reading" data-explanation="‘Look!’ points to an action happening now. Use is + reading with she.">
+                <legend>1. Look! She ___ a book.</legend>
+                <label><input type="radio" name="q1" value="reads" aria-describedby="feedback-1"> reads</label>
+                <label><input type="radio" name="q1" value="is-reading" aria-describedby="feedback-1"> is reading</label>
+                <p id="feedback-1" class="answer-feedback" role="status"></p>
+              </fieldset>
+              <fieldset data-correct="walk" data-explanation="‘Every day’ describes a routine. Use the present simple: they walk.">
+                <legend>2. They ___ to school every day.</legend>
+                <label><input type="radio" name="q2" value="walk" aria-describedby="feedback-2"> walk</label>
+                <label><input type="radio" name="q2" value="are-walking" aria-describedby="feedback-2"> are walking</label>
+                <p id="feedback-2" class="answer-feedback" role="status"></p>
+              </fieldset>
+              <fieldset data-correct="am-writing" data-explanation="‘Right now’ describes an action in progress. Use am + writing with I.">
+                <legend>3. I ___ a message right now.</legend>
+                <label><input type="radio" name="q3" value="write" aria-describedby="feedback-3"> write</label>
+                <label><input type="radio" name="q3" value="am-writing" aria-describedby="feedback-3"> am writing</label>
+                <p id="feedback-3" class="answer-feedback" role="status"></p>
+              </fieldset>
+              <p id="lesson-progress" role="status">0 of 3 questions answered.</p>
+              <button class="check-button" type="reset">Try again</button>
+              <button class="return-button" type="button" id="close-lesson">Back to learning paths</button>
+            </form>
+            <p class="sample-disclaimer">Sample lesson for review, not Hamed’s own teaching material. Answers stay in this page and reset when it reloads.</p>
+            </details>
+          </div>
+        </article>
+        <article class="path-card" aria-labelledby="consultancy-title">
+          <p class="eyebrow">Bayan Learning Advisory</p>
+          <h2 id="consultancy-title">Consultancy</h2>
+          <p class="card-description">Bayan Learning Advisory</p>
+          <p class="card-detail">Curriculum, assessment and digital learning consultancy in English and Arabic.</p>
+          <a class="path-button consultancy-entry" href="consultancy/">Explore Consultancy <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <div id="video-course" hidden tabindex="-1" aria-label="Video lessons"></div>
+    </section>
+    <aside class="proposed" aria-label="Proposed future section"><span>About &amp; links</span><span class="proposed-note">Proposed section · Content to be considered</span></aside>
+  </main>
+  <footer class="container"><p>A simple space for teaching and learning.</p><span>For review only</span></footer>
+</body>
+</html>
